@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지자체 신청금액 한도액 초과 여부 자동 판정 시스템</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>지자체 신청금액 한도액 판정 시스템</h1>
+            <p class="subtitle">지자체별 인구수 대비 신청금액 한도 초과 여부를 자동으로 판정합니다.</p>
+        </header>
+
+        <!-- 요약 카드 영역 -->
+        <section class="summary-cards">
+            <div class="card approved">
+                <div class="card-title">승인 건수</div>
+                <div class="card-value" id="approved-count">0건</div>
+            </div>
+            <div class="card rejected">
+                <div class="card-title">반려 건수</div>
+                <div class="card-value" id="rejected-count">0건</div>
+            </div>
+            <div class="card total-amount">
+                <div class="card-title">승인 신청액 합계</div>
+                <div class="card-value" id="approved-amount-sum">0원</div>
+            </div>
+        </section>
+
+        <!-- 데이터 테이블 영역 -->
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>지자체명</th>
+                        <th>인구수 (명)</th>
+                        <th>신청액 (원)</th>
+                        <th>한도액 (원)</th>
+                        <th>판정</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    <!-- JavaScript dynamic content -->
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
